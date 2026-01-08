@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Bonheur+Royale&display=swap');
+
+body {background-color: #ffffff; padding-top: 5%;padding-left: 5%;padding-right: 5%;}
+.container {
+  border-radius: 13px;
+  padding: 20px;
+
+  background: linear-gradient(
+    120deg,
+    #301CA0,
+    #6F00FF,
+    #9929EA,
+    #7132CA
+  );
+  background-size: 300% 300%;
+
+  animation: containerHue 5s ease-in-out infinite;
+}
+
+@keyframes containerHue {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+nav {
+  font-size: 18px;
+  padding-bottom: 16px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, Helvetica, Arial, sans-serif;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2b2b2b;
+  font-weight: bolder;
+  margin-right: 18px;
+
+  display: inline-block;
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease,
+    opacity 0.25s ease;
+}
+
+nav a:hover {
+  transform: scale(1.12);
+  color: #FEB05D;
+  opacity: 0.9;
+}
+
+nav a.active {
+  color: #ffffff;
+
+  text-shadow:
+    0 0 4px  #6F00FF,
+    0 0 8px  #6F00FF,
+    0 0 16px #9929EA,
+    0 0 28px rgba(153, 41, 234, 0.9);
+  font-weight: 600;
+  font-size: larger;
+}
+
+h1 {
+  font-family: "Bonheur Royale", cursive;
+  color: #FEB05D;
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  margin: 5px 0;
+  padding: 0;
+  text-align: center;
+}
+
+h2{
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+               'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #6F00FF;
+  font-size: 40px;
+  font-style: italic;
+}
+
+
+
+p {color: #FEB05D; font-size: 18px; font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+
+footer {text-align: center; padding: 15px; color: #ffffff;
+
+  text-shadow:
+    0 0 4px  #6F00FF,
+    0 0 8px  #6F00FF,
+    0 0 16px #9929EA,
+    0 0 28px rgba(153, 41, 234, 0.9);
+}
+
+ul {color: #6F00FF; font-size: 22px; font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;}
+
+a {
+  display: inline-block;
+  color: #2b2b2b;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode',
+               'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-decoration: none;
+  font-size: 20px;
+
+  transition:
+    transform 0.25s ease,
+    color 0.25s ease;
+}
+
+a:hover {
+  transform: scale(1.15);
+  color: #FEB05D;
+}
